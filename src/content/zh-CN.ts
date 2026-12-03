@@ -1,0 +1,55 @@
+import type { Dictionary } from './types';
+
+export const zhCN = {
+  locale: 'zh-CN',
+  path: '/zh/',
+  brand: 'Akarin 灯凛科技',
+  meta: {
+    title: '灯凛科技 Akarin — 软件、AI 与网络服务',
+    description: 'Akarin Inc. 灯凛科技是一家设立于美国特拉华州的科技初创公司，提供软件即服务、AI 大模型服务和网络服务。探索旗下开源地理教学项目咕咕地球。',
+  },
+  navigation: { label: '主导航', work: '我们的项目', services: '业务领域', about: '关于我们', contact: '联系我们', menu: '打开导航菜单', skip: '跳转到主要内容' },
+  language: { label: 'EN — 切换为英文', targetLabel: 'EN', targetPath: '/', targetLang: 'en' },
+  theme: { label: '选择外观', light: '日间', dark: '暗黑', system: '跟随系统' },
+  hero: {
+    lines: ['把技术，', '做成好用的产品。'],
+    description: '我们是灯凛科技，做软件、AI 与网络服务，也做让好奇心有处安放的开源工具。',
+    action: '看看我们的项目',
+    secondary: '了解灯凛科技',
+  },
+  project: {
+    heading: '从这个项目认识我们',
+    category: '为地理学习与教学而做',
+    name: '咕咕地球',
+    secondaryName: 'GuEarth',
+    photoCredit: '摄影：Travis Fish / Unsplash',
+    tagline: '地理不止用来记，\n也可以动手探索。',
+    description: '给老师和学生的地理工具。看看三维地形，做一次地理实验，或向 EOQ 智能助手提个问题。咕咕地球把这些放在一起，并开放源代码。',
+    owner: '由灯凛科技开发，属于 Project Pigeon 开源计划。',
+    openSource: '开源 / Apache-2.0',
+    website: '访问咕咕地球',
+    source: '在 GitHub 查看源码',
+    features: ['多源三维地球', 'EOQ 智能助手', '地理实验室', '课堂教学场景'],
+  },
+  services: {
+    heading: '我们做什么。',
+    description: '围绕软件本身，以及软件背后的模型能力与网络连接。',
+    items: [
+      { title: '软件即服务', description: '开发软件，以在线服务的方式提供给需要它的人。' },
+      { title: 'AI 大模型服务', description: '将模型能力接入实际应用，比如咕咕地球中帮助师生探索地理的 EOQ 智能助手。' },
+      { title: '网络服务', description: '与软件、AI 服务一起，关注应用所需的网络连接。' },
+    ],
+  },
+  about: {
+    heading: '关于我们，\n简单说几句。',
+    description: '灯凛科技是一家设立于美国特拉华州的科技初创公司。除了提供技术服务，我们也做开源项目。咕咕地球就是其中一个：你可以使用它、阅读源码，也可以在它的基础上继续创造。',
+    legalLabel: '公司主体',
+    legalValue: 'Akarin Inc.',
+    locationLabel: '注册地',
+    locationValue: '美国特拉华州',
+    focusLabel: '业务方向',
+    focusValue: '软件、AI 与网络服务',
+  },
+  contact: { heading: '来聊聊。', description: '咨询项目、交流想法，或讨论合作，都可以给我们写信。', action: '给灯凛科技发邮件' },
+  footer: { description: '认真做些有用的软件。', copyright: 'Akarin Inc. 保留所有权利。', backToTop: '回到顶部', language: '语言' },
+} satisfies Dictionary;

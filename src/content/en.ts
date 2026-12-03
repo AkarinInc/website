@@ -1,0 +1,55 @@
+import type { Dictionary } from './types';
+
+export const en = {
+  locale: 'en',
+  path: '/',
+  brand: 'Akarin',
+  meta: {
+    title: 'Akarin — Software, AI and network services',
+    description: 'Akarin Inc. is a technology startup incorporated in Delaware, building across SaaS, AI model services, and network services. Explore GuEarth, our open-source geography project.',
+  },
+  navigation: { label: 'Main navigation', work: 'Our work', services: 'What we do', about: 'About us', contact: 'Get in touch', menu: 'Open navigation', skip: 'Skip to content' },
+  language: { label: '中文 — Change language to Chinese', targetLabel: '中文', targetPath: '/zh/', targetLang: 'zh-CN' },
+  theme: { label: 'Choose appearance', light: 'Light', dark: 'Dark', system: 'System' },
+  hero: {
+    lines: ['Technology, made', 'into useful things.'],
+    description: 'We’re Akarin. We build software, AI and network services — and open-source tools that make room for a little curiosity.',
+    action: 'See our work',
+    secondary: 'More about Akarin',
+  },
+  project: {
+    heading: 'A project of ours',
+    category: 'Geography, for learning and teaching',
+    name: 'GuEarth',
+    secondaryName: '咕咕地球',
+    photoCredit: 'Photography: Travis Fish / Unsplash',
+    tagline: 'Less memorising.\nMore exploring.',
+    description: 'A geography tool for students and teachers. Explore 3D terrain, try a geography experiment, or ask the EOQ assistant a question. GuEarth brings them together in one open-source project.',
+    owner: 'Developed by Akarin as part of Project Pigeon.',
+    openSource: 'Open source / Apache-2.0',
+    website: 'Visit GuEarth',
+    source: 'Source on GitHub',
+    features: ['Multi-source 3D Earth', 'EOQ AI assistant', 'Geography laboratory', 'Classroom teaching scenes'],
+  },
+  services: {
+    heading: 'What we work on.',
+    description: 'Our work covers software, AI model services and the networks behind them.',
+    items: [
+      { title: 'Software as a Service', description: 'Building and delivering software that people can use online.' },
+      { title: 'AI model services', description: 'Making model capabilities available to applications, including assistants like EOQ in GuEarth.' },
+      { title: 'Network services', description: 'Working on connectivity alongside our software and AI services.' },
+    ],
+  },
+  about: {
+    heading: 'A little\nabout Akarin.',
+    description: 'We’re a technology startup incorporated in Delaware, United States. Alongside our services, we build open-source projects. GuEarth is one of them: something you can try, read the source of, and build on.',
+    legalLabel: 'Company',
+    legalValue: 'Akarin Inc.',
+    locationLabel: 'Incorporated in',
+    locationValue: 'Delaware, United States',
+    focusLabel: 'Working in',
+    focusValue: 'Software, AI and networks',
+  },
+  contact: { heading: 'Talk to us.', description: 'For questions about our work or to discuss working together.', action: 'Email Akarin' },
+  footer: { description: 'Software, with something to do.', copyright: 'Akarin Inc. All rights reserved.', backToTop: 'Back to top', language: 'Language' },
+} satisfies Dictionary;

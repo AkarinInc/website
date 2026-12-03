@@ -1,0 +1,10 @@
+{
+  "night-trails": {
+    "author": "Travis Fish",
+    "title": "Star trails over silhouetted trees at night",
+    "source": "https://unsplash.com/photos/star-trails-over-silhouetted-trees-at-night-0EggWy3ac68",
+    "license": "Unsplash License",
+    "manifest": "https://github.com/AstraFoundry/design/blob/main/packages/web/assets/backdrops.json",
+    "modifications": "Cropped and resized to landscape and portrait; encoded as AVIF and WebP. No color changes or filters."
+  }
+}

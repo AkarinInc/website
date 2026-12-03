@@ -1,0 +1,99 @@
+:root {
+  --canvas: #fafbfd;
+  --surface: #ffffff;
+  --surface-muted: #edf1f7;
+  --ink: #111827;
+  --muted: #586174;
+  --line: #d7dee9;
+  --blue: #2457e7;
+  --blue-hover: #1744c7;
+  --blue-active: #1238a8;
+  --blue-soft: #e9efff;
+  --on-blue: #ffffff;
+  --about-surface: #244bc5;
+  --about-ink: #ffffff;
+  --about-muted: #d4dfff;
+  --about-line: #5978d5;
+  --display-font: var(--font-fraunces), 'PingFang SC', 'Microsoft YaHei', serif;
+  --body-font: var(--font-plex), 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --photo-ground: #19201f;
+  --photo-ink: #ffffff;
+  --photo-muted: #e2e8f0;
+  --photo-focus: #ffffff;
+  --photo-focus-ink: #111827;
+  --photo-focus-muted: #586174;
+  --photo-focus-line: #d7dee9;
+  --shadow-menu: 0 1px 0 rgb(20 18 14 / .04), 0 4px 10px -2px rgb(20 18 14 / .08);
+  --shadow-focus: 0 8px 0 rgb(20 18 14 / .04), 0 32px 64px -12px rgb(20 18 14 / .2);
+  --radius-control: 10px;
+  --radius-focus: 24px;
+  --radius-stage: 40px;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --duration-press: 120ms;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-color-mode='light']) {
+    --canvas: #0b1220;
+    --surface: #111c2d;
+    --surface-muted: #182439;
+    --ink: #f1f5f9;
+    --muted: #a6b2c6;
+    --line: #334159;
+    --blue: #79a6ff;
+    --blue-hover: #9abaff;
+    --blue-active: #b6cdff;
+    --blue-soft: #172e55;
+    --on-blue: #0b1220;
+    --shadow-menu: 0 1px 0 rgb(0 0 0 / .3), 0 4px 10px -2px rgb(0 0 0 / .5);
+    color-scheme: dark;
+  }
+}
+
+html[data-color-mode='dark'] {
+  --canvas: #0b1220;
+  --surface: #111c2d;
+  --surface-muted: #182439;
+  --ink: #f1f5f9;
+  --muted: #a6b2c6;
+  --line: #334159;
+  --blue: #79a6ff;
+  --blue-hover: #9abaff;
+  --blue-active: #b6cdff;
+  --blue-soft: #172e55;
+  --on-blue: #0b1220;
+  --shadow-menu: 0 1px 0 rgb(0 0 0 / .3), 0 4px 10px -2px rgb(0 0 0 / .5);
+  color-scheme: dark;
+}
+
+html[data-brand='akarin'], html[data-brand='akarin'] [data-theme] {
+  --token-color-primary: var(--blue);
+  --token-color-primary-hover: var(--blue-hover);
+  --token-color-primary-active: var(--blue-active);
+  --token-color-primary-bg: var(--blue-soft);
+  --token-color-primary-bg-hover: var(--blue-soft);
+  --token-color-primary-border: var(--blue);
+  --token-color-primary-border-hover: var(--blue-hover);
+  --token-color-primary-text: var(--blue);
+  --token-color-primary-text-hover: var(--blue-hover);
+  --token-color-primary-text-active: var(--blue-active);
+  --token-color-text-on-primary: var(--on-blue);
+  --token-color-text: var(--ink);
+  --token-color-text-base: var(--ink);
+  --token-color-text-secondary: var(--muted);
+  --token-color-text-tertiary: var(--muted);
+  --token-color-bg-base: var(--canvas);
+  --token-color-bg-container: var(--surface);
+  --token-color-bg-layout: var(--canvas);
+  --token-color-bg-elevated: var(--surface-muted);
+  --token-color-border: var(--line);
+  --token-color-border-secondary: var(--line);
+  --token-color-border-tertiary: var(--line);
+  --token-color-fill-secondary: var(--surface-muted);
+  --token-color-fill-tertiary: var(--surface-muted);
+  --token-color-link: var(--blue);
+  --font-display: var(--display-font);
+}
+
+html[data-brand='akarin'] [data-theme] { color-scheme: inherit; }
