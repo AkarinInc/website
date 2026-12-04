@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { ArrowUpRight, Menu } from 'lucide-react';
 import { Button } from './ui/basic/button';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from './ui/basic/dropdown-menu';
@@ -26,7 +27,7 @@ export function SiteHeader({ dictionary: d, hasContact = false }: { dictionary: 
       <a className="skip-link" href="#main">{d.navigation.skip}</a>
       <header className="site-header">
         <div className="container header-inner">
-          <a className="wordmark" href={d.path} aria-label={d.brand} translate="no">Akarin<span className="brand-period">.</span>{d.locale === 'zh-CN' && <span className="chinese-wordmark">灯凛科技</span>}</a>
+          <a className="wordmark" href={d.path} aria-label={d.brand} translate="no"><Image className="brand-mark" src="/favicon.svg" alt="" width={24} height={24} unoptimized aria-hidden="true" />Akarin<span className="brand-period">.</span>{d.locale === 'zh-CN' && <span className="chinese-wordmark">灯凛科技</span>}</a>
           <nav className="desktop-navigation" aria-label={d.navigation.label}>
             {links.map((link) => <a key={link.href} href={link.href}>{link.label}</a>)}
           </nav>

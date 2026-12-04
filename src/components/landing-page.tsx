@@ -29,7 +29,6 @@ export function LandingPage({ dictionary: d }: { dictionary: Dictionary }) {
         <section className="work-section container" id="work" aria-labelledby="work-heading">
           <div className="section-heading">
             <h2 id="work-heading">{d.project.heading}</h2>
-            <span className="project-license">{d.project.openSource}</span>
           </div>
           <article aria-labelledby="project-name">
             <div className="project-stage">
@@ -73,7 +72,6 @@ export function LandingPage({ dictionary: d }: { dictionary: Dictionary }) {
         <section className="services-section section-space container" id="services" aria-labelledby="services-heading">
           <div className="services-intro">
             <h2 id="services-heading">{d.services.heading}</h2>
-            <p className="body-copy">{d.services.description}</p>
           </div>
           <div className="services-list">
             {d.services.items.map((service) => (
